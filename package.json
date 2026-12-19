@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev:api": "pnpm --filter @scheduler/api dev",
-    "dev:worker": "pnpm --filter @scheduler/worker dev",
-    "dev:scheduler": "pnpm --filter @scheduler/scheduler dev",
-    "dev:web": "pnpm --filter @scheduler/web dev",
-    "build": "pnpm -r run build",
+    "dev:api": "node init && pnpm --filter @scheduler/api dev",
+    "dev:worker": "node init && pnpm --filter @scheduler/worker dev",
+    "dev:scheduler": "node init && pnpm --filter @scheduler/scheduler dev",
+    "dev:web": "node init && pnpm --filter @scheduler/web dev",
+    "build": "node init && pnpm -r run build",
     "docker:up": "docker compose up -d --wait",
     "docker:down": "docker compose down",
     "docker:logs": "docker compose logs -f",
@@ -19,7 +19,7 @@
     "benchmark": "pnpm --filter @scheduler/core benchmark",
     "test:handlers": "pnpm --filter @scheduler/handlers test",
     "test:integration": "tsx scripts/integration-test.ts",
-    "start:render": "bash scripts/render-start.sh",
+    "start:render": "node init && bash scripts/render-start.sh",
     "lint": "eslint ."
   },
   "engines": {

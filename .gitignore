@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+coverage/
+.vite/
+apps/web/dist/
+Agent-Skills.md
+config.bat
